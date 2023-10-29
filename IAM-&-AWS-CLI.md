@@ -12,10 +12,7 @@ Users or Groups can be assigned JSON documents called policies.
 These policies define the permissions of the users  
 In AWS you apply the least privilege principle: don’t give more permissions than a user needs 
 
- 
-
-
- 
+![GetImage](https://github.com/Naveen-13/AWS/assets/80417331/a7a73411-9817-4464-b139-e0dc345978a4)
 
 # How can users access AWS ? 
 ## To access AWS, you have three options: 
@@ -37,6 +34,8 @@ aws iam list-users : to check the IAM users
 
  
 IAM Roles for Services(Ex. EC2) 
+
+
 These roles are created for the EC2 services not for the Users 
 Some common roles are: 
 EC2 Instance Role 
