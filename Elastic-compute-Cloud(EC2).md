@@ -16,6 +16,7 @@ Operating System (OS): Linux, Windows or Mac OS
 ### EC2 User Data:
 script is only run once at the instance first start. It is used to install software, downloading files etc. 
 NOTE: EC2 User Data Script runs with the root user
+
 IN EC2 Public iPv4 will get changed after stopping and starting the instance but the private IPv4 will remain the same
 
 ## EC2 Instance Types - Overview
@@ -59,4 +60,37 @@ m: instance class
   * Cache for in-memory databases (for example, Redis)
   * Data warehousing applications
   * Distributed file system
+
+## Security Groups
+* They control how traffic is allowed into or out of our EC2 Instances.
+* Security groups only contain allow rules
+* Security groups rules can reference by IP or by security groups
+![Screenshot_9](https://github.com/Naveen-13/AWS/assets/80417331/075f081a-fdc8-4cb9-af49-5cba1173dada)
+* Security groups are acting as a “firewall” on EC2 instances
+* They regulate:
+  * Access to Ports
+  * Authorized IP ranges – IPv4 and IPv6
+  * Control of inbound network (from other to the instance)
+  * Control of outbound network (from the instance to other)
+![Screenshot_10](https://github.com/Naveen-13/AWS/assets/80417331/bd48f722-00bd-4798-b9f8-f620063fd9fa)
+
+## Security Groups Good to know
+* Can be attached to multiple instances
+* Locked down to a region / VPC combination
+* Does live “outside” the EC2 – if traffic is blocked the EC2 instance won’t see it
+* It’s good to maintain one separate security group for SSH access
+* If your application is not accessible (time out), then it’s a security group issue.
+* If your application gives a "connection refused" error, then it’s an application error or it’s not launched.
+* All inbound traffic is blocked by default.
+* All outbound traffic is authorized by default.
+
+![Screenshot_11](https://github.com/Naveen-13/AWS/assets/80417331/241db62c-8d97-4709-8633-a292a0fbb819)
+
+### Classic Ports to know.
+* 22 = SSH (Secure Shell) - log into a Linux instance
+* 21 = FTP (File Transfer Protocol) – upload files into a file share
+* 22 = SFTP (Secure File Transfer Protocol) – upload files using SSH
+* 80 = HTTP – access unsecured websites
+* 443 = HTTPS – access secured websites
+* 3389 = RDP (Remote Desktop Protocol) – log into a Windows instance
 
