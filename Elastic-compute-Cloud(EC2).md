@@ -94,3 +94,7 @@ m: instance class
 * 443 = HTTPS – access secured websites
 * 3389 = RDP (Remote Desktop Protocol) – log into a Windows instance
 
+## SSH Connection:
+First, we need to be present on the directory where .pem file is present. Also, make sure there are no spaces in pem file name.
+
+ssh -i fileName.pem ec2Username@publicIP
