@@ -98,3 +98,7 @@ m: instance class
 First, we need to be present on the directory where .pem file is present. Also, make sure there are no spaces in pem file name.
 
 ssh -i fileName.pem ec2Username@publicIP
+
+NOTE: Never enter the iam credentials i.e access key and Key Id in the ec2 instance
+
+To access the aws via ec2 terminal we can attach the IAM role to the ec2 instance in the security options.
