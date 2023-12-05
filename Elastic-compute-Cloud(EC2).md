@@ -103,3 +103,11 @@ NOTE: Never enter the iam credentials i.e access key and Key Id in the ec2 insta
 
 To access the aws via ec2 terminal we can attach the IAM role to the ec2 instance in the security options.
 
+Entering the Key ID and access key in terminal is not a good idea as it can get leak. Best way is to attach IAM role to the ec2 instance,
+
+Instance > Actions > Security > Modify IAM role
+
+## EC2 Instances Purchasing Options
+
+
+
