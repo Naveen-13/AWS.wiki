@@ -127,4 +127,21 @@ On-Demand Instances – short workload, predictable pricing, pay by second
 
 * Capacity Reservations – reserve capacity in a specific AZ for any duration
 
+## Public and Private IP
+
+IPv4 is 4 numbers separated by dot.
+
+IPv4: [0-255].[0-255].[0-255].[0-255]
+
+### Elastic IP
+
+When you stop and then start an EC2 instance, it can change its public IP. If you need to have a fixed public IP for your instance, you need an Elastic IP. An Elastic IP is a public IPv4 IP you own as long as you don’t delete it. You can attach it to one instance at a time.
+
+Overall, try to avoid using Elastic IP:
+* They often reflect poor architectural decisions
+* Instead, use a random public IP and register a DNS name to it
+* Or, as we’ll see later, use a Load Balancer and don’t use a public IP
+
+
+
 
