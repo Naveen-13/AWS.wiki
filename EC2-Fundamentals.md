@@ -173,6 +173,8 @@ On start, the following happens:
 * First start: the OS boots & the EC2 User Data script is run
 * Following starts: the OS boots up
 * Then your application starts, caches get warmed up, and that can take time! 
+![Screenshot_15](https://github.com/Naveen-13/AWS/assets/80417331/9625ac40-eb3c-4957-b529-0902760d50f5)
+
 
 
 
