@@ -163,7 +163,16 @@ The ENI can have the following attributes:
 
 * You can create ENI independently and attach them on the fly (move them) on EC2 instances for failover
 * Bound to a specific availability zone (AZ)
+![Screenshot_14](https://github.com/Naveen-13/AWS/assets/80417331/3c75a740-ccda-4a0e-a3ea-4c5dbb0bc949)
 
+## EC2 Hibernate
+* We know we can stop, terminate instances
+    * Stop – the data on disk (EBS) is kept intact in the next start
+    * Terminate – any EBS volumes (root) also set-up to be destroyed is lost
+On start, the following happens:
+* First start: the OS boots & the EC2 User Data script is run
+* Following starts: the OS boots up
+* Then your application starts, caches get warmed up, and that can take time! 
 
 
 
