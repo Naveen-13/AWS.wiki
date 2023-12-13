@@ -175,6 +175,17 @@ On start, the following happens:
 * Then your application starts, caches get warmed up, and that can take time! 
 ![Screenshot_15](https://github.com/Naveen-13/AWS/assets/80417331/9625ac40-eb3c-4957-b529-0902760d50f5)
 
+## EC2 Instance Storage
+
+### EBS Volume
+* EBS (Elastic Block Store) Volume is a network drive you can attach to your instances while they run
+* allows your instances to persist data, even after their termination
+* bound to a specific availability zone
+* Analogy: Think of them as a “network USB stick”
+* It’s locked to an Availability Zone (AZ). An EBS Volume in us-east-1a cannot be attached to us-east-1b. To move a volume across, you first need to snapshot it
+* Controls the EBS behaviour when an EC2 instance terminates
+• By default, the root EBS volume is deleted (attribute enabled)
+• By default, any other attached EBS volume is not deleted (attribute disabled)
 
 
 
