@@ -98,6 +98,7 @@ m: instance class
 First, we need to be present on the directory where .pem file is present. Also, make sure there are no spaces in pem file name.
 
 ssh -i fileName.pem ec2Username@publicIP
+e.g ssh -i filename ec2-user@publicip   //for ec2 linux machine ec2-user is already created user
 
 NOTE: Never enter the iam credentials i.e access key and Key Id in the ec2 instance
 
