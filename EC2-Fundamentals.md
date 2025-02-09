@@ -143,6 +143,14 @@ Overall, try to avoid using Elastic IP:
 * Instead, use a random public IP and register a DNS name to it
 * Or, as we’ll see later, use a Load Balancer and don’t use a public IP
 
+### Private and Public IP In AWS EC2
+* By Default EC2 comes with 
+    1. private IP for internal AWS network
+    2. public IP for www
+* when we are doing SSH to ec2 machine
+    1. we can't use private IP as we are not in same network
+    2. we have to use public ip.
+
 ## Placement Groups
 * Sometimes you want control over the EC2 Instance placement strategy
 * That strategy can be defined using placement groups
