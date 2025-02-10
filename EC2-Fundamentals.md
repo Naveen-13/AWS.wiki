@@ -189,6 +189,7 @@ The ENI can have the following attributes:
 * Bound to a specific availability zone (AZ)
 ![Screenshot_14](https://github.com/Naveen-13/AWS/assets/80417331/3c75a740-ccda-4a0e-a3ea-4c5dbb0bc949)
 
+We an create ENI on network and security > Network Interface menu.
 ## EC2 Hibernate
 * We know we can stop, terminate instances
     * Stop – the data on disk (EBS) is kept intact in the next start
