@@ -200,6 +200,16 @@ On start, the following happens:
 * Then your application starts, caches get warmed up, and that can take time! 
 ![Screenshot_15](https://github.com/Naveen-13/AWS/assets/80417331/9625ac40-eb3c-4957-b529-0902760d50f5)
 
+In EC2 Hibernation the in-memory RAM state is dumped into the EBS and when we start the EC# the RAM in memory get preserved
+
+Points:
+Boot is faster
+Root EBS volume must be encrypted
+Ram sze < 150GB
+Instance can NOT hibernate more than 60 days.
+
+Use:
+Long running processing 
 ## EC2 Instance Storage
 
 ### EBS Volume
