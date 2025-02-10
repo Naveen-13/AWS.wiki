@@ -162,18 +162,19 @@ Overall, try to avoid using Elastic IP:
 3. C: if AZ fails all instance fails
 4. use: Bigdata job that needs to complete fast
 * **Spread**—spreads instances across underlying hardware (max 7 instances per group per AZ)
-in this, all ec2 will be in same AZ.
-P :high network and low latency
-C: if AZ fails all instance fails
-use: Bigdata job that needs to complete fast
-* **Partition**—spreads instances across many different partitions (which rely on different sets of racks) within an AZ. Scales to 100s of EC2 instances per group (Hadoop, Cassandra, Kafka
-partition is like rack and can have multiple instance in it
-upto 7 partition per AZ
-can span across mutiple AZ in same region
-upto 100 instacnes
-instanes in one partition do not share rack with the instance in other partitions
-a partion failure can affect many ec2 but wont effect other partition
-ec2 get access to the partition info as metadata
+1. in this, all ec2 will be in same AZ.
+2. P :high network and low latency
+3. C: if AZ fails all instance fails
+4. use: Bigdata job that needs to complete fast
+* **Partition**—spreads instances across many different partitions (which rely on different sets of racks) within an AZ. Scales to 100s of EC2 instances
+1. per group (Hadoop, Cassandra, Kafka
+2. partition is like rack and can have multiple instance in it
+3. upto 7 partition per AZ
+4. can span across mutiple AZ in same region
+5. upto 100 instacnes
+6. instanes in one partition do not share rack with the instance in other partitions
+7. a partion failure can affect many ec2 but wont effect other partition
+8. ec2 get access to the partition info as metadata
 ## Elastic Network Interfaces (ENI)
 Logical component in a VPC that represents a virtual network card
 The ENI can have the following attributes:
