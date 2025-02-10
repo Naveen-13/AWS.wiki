@@ -210,7 +210,7 @@ Instance can NOT hibernate more than 60 days.
 
 Use:
 Long running processing 
-## EC2 Instance Storage
+
 
 
 
