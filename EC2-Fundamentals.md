@@ -157,10 +157,10 @@ Overall, try to avoid using Elastic IP:
 * When you create a placement group, you specify one of the following 
 ### strategies for the group:
 * **Cluster**—clusters instances into a low-latency group in a single Availability Zone
-in this, all ec2 will be in same AZ.
-P: high network and low latency
-C: if AZ fails all instance fails
-use: Bigdata job that needs to complete fast
+1.in this, all ec2 will be in same AZ.
+2. P: high network and low latency
+3. C: if AZ fails all instance fails
+4. use: Bigdata job that needs to complete fast
 * **Spread**—spreads instances across underlying hardware (max 7 instances per group per AZ)
 in this, all ec2 will be in same AZ.
 P :high network and low latency
